@@ -468,3 +468,42 @@ html:not(.js) .perde>span{display:none}
 .arac-sonuc td.not{text-align:left;font-size:13px;color:var(--gri)}
 .arac-sonuc .hata{padding:12px 0;color:var(--yazi)}
 .js .noscript-uyari{display:none}
+.wp-git+.wp-git{margin-top:8px}
+
+/* Araç dizini ve araç sayfaları */
+.arac-ara-kutu{display:grid;gap:8px;max-width:520px;margin-bottom:40px}
+.arac-ara-kutu[hidden],.arac-yok[hidden],.arac-grup[hidden],.arac-kart[hidden]{display:none}
+.arac-ara-kutu label{font-size:14px;color:var(--yazi)}
+.arac-ara-kutu input{font:inherit;color:var(--yazi);background:var(--zemin-2);border:1px solid var(--cizgi);border-radius:999px;padding:14px 20px;width:100%}
+.arac-yok{margin-bottom:32px;color:var(--yazi)}
+.arac-grup+.arac-grup{margin-top:56px}
+.arac-grup h2{font-size:clamp(30px,3vw,40px);margin-bottom:18px}
+.arac-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.arac-kart{display:flex;flex-direction:column;gap:10px;background:var(--zemin-2);border-radius:20px;padding:28px;min-height:200px;transition:transform .4s var(--egri)}
+.arac-kart:hover{transform:translateY(-4px)}
+.arac-kart h3{font-size:28px;margin:0}.arac-kart p{font-size:15px}
+.arac-kart .ok{margin-top:auto;color:var(--yazi);text-decoration:underline;text-underline-offset:4px;font-size:14px}
+.taslak-etiket{display:inline-block;align-self:flex-start;font-size:12px;letter-spacing:.02em;color:var(--murekkep);background:#e9c46a;border-radius:999px;padding:3px 10px}
+.arac-alan{border:1px solid var(--cizgi);border-radius:14px;padding:16px 18px;display:grid;gap:12px;min-width:0}
+.arac-alan[hidden]{display:none}
+.arac-alan legend{font-size:14px;color:var(--yazi);padding:0 6px}
+.form-uc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.arac-gizlilik{font-size:14px;margin-top:-16px}
+.arac-bilgi h2{font-size:clamp(26px,2.6vw,34px);margin:36px 0 12px}
+.arac-bilgi h2:first-child{margin-top:0}
+.tarife-bilgi,.arac-guncelleme{font-size:13px;color:var(--gri);margin-top:20px}
+.tarife-bilgi:empty{display:none}
+.sonuc-ek{padding:14px 0 10px;border-top:1px solid var(--cizgi)}
+.sonuc-ek-baslik{color:var(--yazi);font-size:14px;margin-bottom:8px}
+.sonuc-ek ul{padding-left:18px;font-size:13px;color:var(--gri)}.sonuc-ek li+li{margin-top:4px}
+.zaman-cizelgesi{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--cizgi)}
+.zaman-cizelgesi li{position:relative;padding:6px 0 12px;display:grid;gap:2px}
+.zaman-cizelgesi li::before{content:"";position:absolute;left:-25px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--zemin);border:2px solid var(--yazi)}
+.zaman-cizelgesi li.gecti::before{background:var(--yazi)}
+.zc-tarih{font-family:var(--sayi);color:var(--yazi);font-size:17px}.zc-ad{font-size:14px;color:var(--gri)}
+@media(max-width:960px){.arac-izgara{grid-template-columns:1fr}}
+@media(max-width:560px){.form-uc{grid-template-columns:1fr 1fr 1fr;gap:8px}.arac-sonuc th{width:45%}}
+.arac-grup{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:start;padding-top:32px;border-top:1px solid var(--cizgi)}
+.arac-grup+.arac-grup{margin-top:32px}
+.arac-grup .arac-izgara{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){.arac-grup{grid-template-columns:1fr;gap:14px}.arac-grup .arac-izgara{grid-template-columns:1fr}}@media(max-width:560px){.arac-sonuc .vurgu td{font-size:16px}.arac-sonuc table{font-size:14px}}

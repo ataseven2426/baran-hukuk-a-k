@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<title>İhbar Tazminatı Hesaplama · Hesaplama Araçları · Baran Hukuk ve Danışmanlık</title>
+<meta name="description" content="Çalışma süresine göre ihbar süresini (2, 4, 6 veya 8 hafta) ve brüt ihbar tazminatını yaklaşık olarak hesaplayın.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body class="ic">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust"><div class="k">
+  <a class="logo" href="index.html">Baran Hukuk<small>VE DANIŞMANLIK</small></a>
+  <nav id="ana-menu" aria-label="Ana menü">
+    <a href="index.html">Ana Sayfa</a><a href="calisma-alanlari.html">Çalışma Alanları</a><a href="ozgecmis.html">Özgeçmiş</a><a href="dilekceler.html">Dilekçeler</a><a href="hukuki-bilgiler.html">Hukuki Bilgiler</a><a href="hesaplama-araclari.html">Araçlar</a><a href="blog.html">Blog</a>
+    <a class="mobil-iletisim" href="iletisim.html">İletişim</a>
+  </nav>
+  <a class="btn ust-iletisim" href="iletisim.html">İletişim</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="ana-menu"><span class="menu-cizgi" aria-hidden="true"></span><span class="gizli">Menüyü aç</span></button>
+</div></header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div class="sutunlar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="k kademeli">
+    <nav class="yol" aria-label="Konum"><a href="index.html">Ana Sayfa</a><span>/</span><a href="hesaplama-araclari.html">Hesaplama Araçları</a><span>/</span>İhbar tazminatı</nav>
+    <span class="etk">İş</span>
+    <h1>İhbar tazminatı <em>hesaplama</em></h1>
+    <p>Çalışma süresine göre ihbar süresini ve ihbar tazminatını gösterir.</p>
+  </div>
+</div>
+
+<section class="bolum"><div class="k iki-kolon">
+  <div class="araclar">
+    <p class="uyari noscript-uyari">Hesaplama aracının çalışması için tarayıcınızda JavaScript açık olmalıdır.</p>
+    <form class="form arac" id="ihbar" novalidate>
+      <h2>Bilgileri giriniz</h2>
+      <div class="form-iki">
+        <div class="form-grup"><label for="ih-giris">İşe giriş tarihi</label><input id="ih-giris" type="date" required></div>
+        <div class="form-grup"><label for="ih-cikis">İşten çıkış tarihi</label><input id="ih-cikis" type="date" required></div>
+      </div>
+      <div class="form-iki">
+        <div class="form-grup"><label for="ih-ucret">Aylık giydirilmiş brüt ücret, TL</label><input id="ih-ucret" inputmode="decimal" maxlength="20" autocomplete="off" required placeholder="örn. 40.000"></div>
+        <div class="form-grup"><label for="ih-gv">Gelir vergisi oranı, % <span class="ipucu">(isteğe bağlı)</span></label><input id="ih-gv" inputmode="decimal" maxlength="5" autocomplete="off" placeholder="örn. 15"></div>
+      </div>
+      <p class="ipucu">Gelir vergisi oranı, işçinin o yılki kümülatif gelirine göre değişir (vergi dilimi). Bilmiyorsanız boş bırakınız; brüt tutar ve damga vergisi yine gösterilir.</p>
+      <button class="btn" type="submit">Hesapla</button>
+      <div class="arac-sonuc" id="ihbar-sonuc" aria-live="polite" hidden></div>
+    </form>
+    <p class="arac-gizlilik">Girdiğiniz bilgiler cihazınızdan çıkmaz; hesap tamamen tarayıcınızda yapılır ve hiçbir yere gönderilmez.</p>
+
+    <div class="arac-bilgi metin">
+      <h2>Nasıl hesaplanır?</h2>
+      <p>İhbar süresi çalışma süresine göre belirlenir: altı aydan az çalışmada 2 hafta, altı aydan bir buçuk yıla kadar 4 hafta, bir buçuk yıldan üç yıla kadar 6 hafta, üç yıldan fazla çalışmada 8 haftadır. İhbar tazminatı, bu süreye ait giydirilmiş brüt ücrettir (günlük ücret = aylık ücret / 30). Tutardan gelir vergisi ve damga vergisi kesilir.</p>
+      <h2>Dayanak mevzuat</h2>
+      <ul><li>4857 sayılı İş Kanunu m.17</li><li>193 sayılı Gelir Vergisi Kanunu m.61 ve m.103</li><li>488 sayılı Damga Vergisi Kanunu (1) sayılı tablo</li></ul>
+      <h2>Kapsam dışı durumlar</h2>
+      <ul><li>Fesih bildiriminin usulüne uygun yapılıp yapılmadığı ve ihbar tazminatına hak kazanılıp kazanılmadığı</li><li>Toplu iş sözleşmesi veya iş sözleşmesiyle artırılmış ihbar süreleri</li><li>Gelir vergisinin kümülatif matraha göre kesin hesabı ve asgari ücret istisnası</li></ul>
+      <p class="arac-guncelleme">Son güncelleme: 29 Kasım 2026</p>
+      <p class="uyari"><strong>Sonuç bilgilendirme amaçlı tahmindir, hukuki görüş yerine geçmez. Somut durumunuz için avukata danışınız.</strong></p>
+    </div>
+  </div>
+  <aside class="yan-kutu">
+    <h3>Diğer araçlar</h3>
+    <a href="arac-kidem-tazminati.html">Kıdem tazminatı</a><a href="arac-yillik-izin.html">Yıllık izin</a><a href="arac-fazla-calisma.html">Fazla çalışma</a>
+    <h3>İlgili yazılar</h3>
+    <a href="blog-kidem-tazminati-sartlari.html">Kıdem tazminatına kimler hak kazanır?</a>
+    <a href="hesaplama-araclari.html">Tüm araçlar</a>
+  </aside>
+</div></section>
+<script src="assets/js/tarifeler.js" defer></script>
+<script src="assets/js/hesap-tarih.js" defer></script>
+<script src="assets/js/hesap-genel.js" defer></script>
+<script src="assets/js/hesap-is.js" defer></script>
+<script src="assets/js/araclar.js" defer></script></main>
+
+<footer><div class="k">
+  <div class="alt">
+    <div><b>Baran Hukuk ve Danışmanlık</b>Fatih Sultan Mehmet Mh. Eren Sk. No: 29/2<br>Horasan / Erzurum<br>Çalışma saatleri: 08.00 – 17.00<br><br>Av. Gündüz Baran<a href="tel:+905428032625">+90 542 803 26 25</a><a href="mailto:av.gunduzbrn@gmail.com">av.gunduzbrn@gmail.com</a>Av. Serkan Baran<a href="tel:+905306728825">+90 530 672 88 25</a><a href="mailto:baranhukuk25@gmail.com">baranhukuk25@gmail.com</a></div>
+    <div><b>Sayfalar</b><a href="index.html">Ana Sayfa</a><a href="ozgecmis.html">Özgeçmiş</a><a href="dilekceler.html">Dilekçeler</a><a href="hukuki-bilgiler.html">Hukuki Bilgiler</a><a href="hesaplama-araclari.html">Hesaplama Araçları</a><a href="arac-sure-hesaplama.html">Süre hesaplama</a><a href="arac-infaz-hesaplama.html">İnfaz hesaplama</a><a href="blog.html">Blog</a></div>
+    <div><b>Çalışma Alanları</b><a href="ceza-hukuku.html">Ceza</a><a href="aile-ve-miras-hukuku.html">Aile ve Miras</a><a href="gayrimenkul-ve-kira-hukuku.html">Gayrimenkul ve Kira</a><a href="is-ve-sosyal-guvenlik-hukuku.html">İş ve Sosyal Güvenlik</a><a href="icra-ve-ticaret-hukuku.html">İcra ve Ticaret</a><a href="idare-hukuku.html">İdare</a><a href="trafik-kazasi-ve-sigorta-tazminati.html">Trafik ve Sigorta</a><a href="kamulastirma-kadastro-ve-kirsal-uyusmazliklar.html">Kamulaştırma ve Kadastro</a><a href="genel-borclar-ve-tazminat.html">Borçlar ve Tazminat</a><a href="tarim-hayvancilik-ve-kooperatif.html">Tarım ve Kooperatif</a></div>
+    <div><b>İletişim</b><a href="iletisim.html">İletişim formu</a><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="gizlilik-politikasi.html">Gizlilik Politikası</a><a href="cerez-politikasi.html">Çerez Politikası</a></div>
+  </div>
+  <div class="dev-ad-alan">
+    <div class="alt-foto" aria-hidden="true"><img src="assets/img/alt-dag.jpg" alt="" width="1920" height="1282" loading="lazy"></div>
+    <p class="dev-ad" aria-hidden="true">Baran Hukuk</p>
+  </div>
+  <div class="telif"><span>© Baran Hukuk ve Danışmanlık</span><span>Sitedeki bilgiler genel niteliktedir, hukuki görüş yerine geçmez.</span></div>
+</div></footer>
+
+<div class="wp">
+  <div class="wp-kutu" id="wp-kutu" role="dialog" aria-labelledby="wp-baslik" hidden>
+    <button class="wp-kapat" type="button" aria-label="Kutuyu kapat">×</button>
+    <p class="wp-baslik" id="wp-baslik">Baran Hukuk ve Danışmanlık</p>
+    <p class="wp-mesaj">Merhaba, size nasıl yardımcı olabilirim?</p>
+    <p class="wp-not">Lütfen mesajınızda dava veya olay ayrıntısı ile sağlık, sabıka kaydı gibi özel nitelikli bilgiler paylaşmayınız. WhatsApp üzerinden yazışma vekâlet ilişkisi doğurmaz. WhatsApp'a geçtiğinizde mesajlarınız Meta'nın (WhatsApp) gizlilik koşullarına tabidir; ayrıntı için <a href="kvkk.html">KVKK Aydınlatma Metni</a>.</p>
+    <a class="wp-git" href="https://wa.me/905428032625?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">Av. Gündüz Baran'a yaz</a>
+    <a class="wp-git" href="https://wa.me/905306728825?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">Av. Serkan Baran'a yaz</a>
+  </div>
+  <button class="wp-balon" type="button" hidden>Size nasıl yardımcı olabilirim?</button>
+  <a class="wp-btn" href="https://wa.me/905306728825?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-controls="wp-kutu" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7.6c.3-.6.8-.6 1.1 0l.8 1.7c.2.4.1.8-.2 1.1l-.6.6c.6 1.3 1.6 2.3 2.9 2.9l.6-.6c.3-.3.7-.4 1.1-.2l1.7.8c.6.3.6.8 0 1.1-.8.5-1.8.8-2.7.6-2.6-.6-4.6-2.6-5.2-5.2-.2-.9.1-1.9.5-2.8Z" fill="currentColor"/></svg>
+    <span class="gizli">WhatsApp ile yazın</span>
+  </a>
+</div>
+</body>
+</html>

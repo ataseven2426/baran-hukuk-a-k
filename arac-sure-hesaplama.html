@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<title>Hukuki Süre ve E-Tebligat Hesaplama · Hesaplama Araçları · Baran Hukuk ve Danışmanlık</title>
+<meta name="description" content="Tebliğ veya e-tebligat tarihinden itibaren gün, hafta, ay ve yıl olarak süre hesaplayın; hafta sonu, resmî tatil ve adli tatil uzaması dahil son günü görün.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body class="ic">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust"><div class="k">
+  <a class="logo" href="index.html">Baran Hukuk<small>VE DANIŞMANLIK</small></a>
+  <nav id="ana-menu" aria-label="Ana menü">
+    <a href="index.html">Ana Sayfa</a><a href="calisma-alanlari.html">Çalışma Alanları</a><a href="ozgecmis.html">Özgeçmiş</a><a href="dilekceler.html">Dilekçeler</a><a href="hukuki-bilgiler.html">Hukuki Bilgiler</a><a href="hesaplama-araclari.html">Araçlar</a><a href="blog.html">Blog</a>
+    <a class="mobil-iletisim" href="iletisim.html">İletişim</a>
+  </nav>
+  <a class="btn ust-iletisim" href="iletisim.html">İletişim</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="ana-menu"><span class="menu-cizgi" aria-hidden="true"></span><span class="gizli">Menüyü aç</span></button>
+</div></header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div class="sutunlar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="k kademeli">
+    <nav class="yol" aria-label="Konum"><a href="index.html">Ana Sayfa</a><span>/</span><a href="hesaplama-araclari.html">Hesaplama Araçları</a><span>/</span>Hukuki süre</nav>
+    <span class="etk">Süreler ve Masraflar</span>
+    <h1>Hukuki süre ve <em>e-tebligat</em></h1>
+    <p>Bir sürenin son gününü; hafta sonu, resmî tatil ve adli tatil uzamasını dikkate alarak gösterir.</p>
+  </div>
+</div>
+
+<section class="bolum"><div class="k iki-kolon">
+  <div class="araclar">
+    <p class="uyari noscript-uyari">Hesaplama aracının çalışması için tarayıcınızda JavaScript açık olmalıdır.</p>
+    <form class="form arac" id="sure" novalidate>
+      <h2>Bilgileri giriniz</h2>
+      <label class="onay"><input type="checkbox" id="s-etebligat"> <span>Tebligat e-tebligat (UETS) adresime geldi</span></label>
+      <div class="form-grup"><label for="s-bas" id="s-bas-etiket">Tebliğ veya başlangıç tarihi</label><input id="s-bas" type="date" required></div>
+      <div class="form-iki">
+        <div class="form-grup"><label for="s-sayi">Süre</label><input id="s-sayi" type="number" min="1" max="3650" step="1" inputmode="numeric" required placeholder="örn. 14"></div>
+        <div class="form-grup"><label for="s-birim">Birim</label><select id="s-birim"><option value="gun">Gün</option><option value="hafta">Hafta</option><option value="ay">Ay</option><option value="yil">Yıl</option></select></div>
+      </div>
+      <div class="form-grup"><label for="s-usul">Adli tatil kuralı</label>
+        <select id="s-usul">
+          <option value="hukuk">Hukuk yargılaması (tatil bitiminden itibaren 7 gün uzar)</option>
+          <option value="idari">İdari yargılama (tatil bitiminden itibaren 7 gün uzar)</option>
+          <option value="ceza">Ceza yargılaması (tatil bitiminden itibaren 3 gün uzar)</option>
+          <option value="yok">Adli tatilde işleyen iş veya icra işlemi (uzama yok)</option>
+        </select></div>
+      <button class="btn" type="submit">Hesapla</button>
+      <div class="arac-sonuc" id="sure-sonuc" aria-live="polite" hidden></div>
+    </form>
+    <p class="arac-gizlilik">Girdiğiniz bilgiler cihazınızdan çıkmaz; hesap tamamen tarayıcınızda yapılır ve hiçbir yere gönderilmez.</p>
+
+    <div class="arac-bilgi metin">
+      <h2>Nasıl hesaplanır?</h2>
+      <p>Gün olarak belirlenen sürelerde tebliğ günü sayılmaz; süre ertesi gün başlar. Hafta, ay ve yıl olarak belirlenen süreler, başladığı güne karşılık gelen günde biter; o ayda karşılık gelen gün yoksa ayın son gününde biter. Son gün hafta sonuna veya resmî tatile rastlarsa süre, tatili izleyen ilk iş günü biter. Son gün adli tatile (20 Temmuz – 31 Ağustos) rastlarsa süre, tatilin bitiminden itibaren seçilen gün kadar uzar.</p>
+      <p>E-tebligat, muhatabın elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda tebliğ edilmiş sayılır; süre bu günden itibaren işler.</p>
+      <h2>Dayanak mevzuat</h2>
+      <ul>
+        <li>6100 sayılı Hukuk Muhakemeleri Kanunu m.92, 93, 104</li>
+        <li>2577 sayılı İdari Yargılama Usulü Kanunu m.61</li>
+        <li>5271 sayılı Ceza Muhakemesi Kanunu m.331</li>
+        <li>7201 sayılı Tebligat Kanunu m.7/a ve Elektronik Tebligat Yönetmeliği</li>
+        <li>2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun</li>
+      </ul>
+      <h2>Kapsam dışı durumlar</h2>
+      <ul>
+        <li>Mahkemenin kararla belirlediği özel süreler ve sürenin saat olarak belirlendiği haller</li>
+        <li>İdari izin olarak ilan edilen ek tatil günleri</li>
+        <li>Adli tatilde görülecek işlerin dosyaya özgü belirlenmesi</li>
+        <li>Tebligatın usulsüz yapıldığı haller</li>
+      </ul>
+      <p class="tarife-bilgi" data-tarife="tatiller"></p>
+      <p class="arac-guncelleme">Son güncelleme: 29 Kasım 2026</p>
+      <p class="uyari"><strong>Sonuç bilgilendirme amaçlı tahmindir, hukuki görüş yerine geçmez. Somut durumunuz için avukata danışınız.</strong></p>
+    </div>
+  </div>
+  <aside class="yan-kutu">
+    <h3>Diğer araçlar</h3>
+    <a href="arac-yasal-faiz.html">Yasal faiz</a><a href="arac-infaz-hesaplama.html">İnfaz (yatar) hesaplama</a>
+    <h3>İlgili yazılar</h3>
+    <a href="blog-icra-takibine-itiraz.html">Ödeme emrine itiraz</a><a href="blog-idari-dava-acma-suresi.html">İdari dava açma süresi</a>
+    <a href="hesaplama-araclari.html">Tüm araçlar</a>
+  </aside>
+</div></section>
+<script src="assets/js/tarifeler.js" defer></script>
+<script src="assets/js/hesap-tarih.js" defer></script>
+<script src="assets/js/hesap-genel.js" defer></script>
+<script src="assets/js/araclar.js" defer></script>
+</main>
+
+<footer><div class="k">
+  <div class="alt">
+    <div><b>Baran Hukuk ve Danışmanlık</b>Fatih Sultan Mehmet Mh. Eren Sk. No: 29/2<br>Horasan / Erzurum<br>Çalışma saatleri: 08.00 – 17.00<br><br>Av. Gündüz Baran<a href="tel:+905428032625">+90 542 803 26 25</a><a href="mailto:av.gunduzbrn@gmail.com">av.gunduzbrn@gmail.com</a>Av. Serkan Baran<a href="tel:+905306728825">+90 530 672 88 25</a><a href="mailto:baranhukuk25@gmail.com">baranhukuk25@gmail.com</a></div>
+    <div><b>Sayfalar</b><a href="index.html">Ana Sayfa</a><a href="ozgecmis.html">Özgeçmiş</a><a href="dilekceler.html">Dilekçeler</a><a href="hukuki-bilgiler.html">Hukuki Bilgiler</a><a href="hesaplama-araclari.html">Hesaplama Araçları</a><a href="arac-sure-hesaplama.html">Süre hesaplama</a><a href="arac-infaz-hesaplama.html">İnfaz hesaplama</a><a href="blog.html">Blog</a></div>
+    <div><b>Çalışma Alanları</b><a href="ceza-hukuku.html">Ceza</a><a href="aile-ve-miras-hukuku.html">Aile ve Miras</a><a href="gayrimenkul-ve-kira-hukuku.html">Gayrimenkul ve Kira</a><a href="is-ve-sosyal-guvenlik-hukuku.html">İş ve Sosyal Güvenlik</a><a href="icra-ve-ticaret-hukuku.html">İcra ve Ticaret</a><a href="idare-hukuku.html">İdare</a><a href="trafik-kazasi-ve-sigorta-tazminati.html">Trafik ve Sigorta</a><a href="kamulastirma-kadastro-ve-kirsal-uyusmazliklar.html">Kamulaştırma ve Kadastro</a><a href="genel-borclar-ve-tazminat.html">Borçlar ve Tazminat</a><a href="tarim-hayvancilik-ve-kooperatif.html">Tarım ve Kooperatif</a></div>
+    <div><b>İletişim</b><a href="iletisim.html">İletişim formu</a><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="gizlilik-politikasi.html">Gizlilik Politikası</a><a href="cerez-politikasi.html">Çerez Politikası</a></div>
+  </div>
+  <div class="dev-ad-alan">
+    <div class="alt-foto" aria-hidden="true"><img src="assets/img/alt-dag.jpg" alt="" width="1920" height="1282" loading="lazy"></div>
+    <p class="dev-ad" aria-hidden="true">Baran Hukuk</p>
+  </div>
+  <div class="telif"><span>© Baran Hukuk ve Danışmanlık</span><span>Sitedeki bilgiler genel niteliktedir, hukuki görüş yerine geçmez.</span></div>
+</div></footer>
+
+<div class="wp">
+  <div class="wp-kutu" id="wp-kutu" role="dialog" aria-labelledby="wp-baslik" hidden>
+    <button class="wp-kapat" type="button" aria-label="Kutuyu kapat">×</button>
+    <p class="wp-baslik" id="wp-baslik">Baran Hukuk ve Danışmanlık</p>
+    <p class="wp-mesaj">Merhaba, size nasıl yardımcı olabilirim?</p>
+    <p class="wp-not">Lütfen mesajınızda dava veya olay ayrıntısı ile sağlık, sabıka kaydı gibi özel nitelikli bilgiler paylaşmayınız. WhatsApp üzerinden yazışma vekâlet ilişkisi doğurmaz. WhatsApp'a geçtiğinizde mesajlarınız Meta'nın (WhatsApp) gizlilik koşullarına tabidir; ayrıntı için <a href="kvkk.html">KVKK Aydınlatma Metni</a>.</p>
+    <a class="wp-git" href="https://wa.me/905428032625?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">Av. Gündüz Baran'a yaz</a>
+    <a class="wp-git" href="https://wa.me/905306728825?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">Av. Serkan Baran'a yaz</a>
+  </div>
+  <button class="wp-balon" type="button" hidden>Size nasıl yardımcı olabilirim?</button>
+  <a class="wp-btn" href="https://wa.me/905306728825?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-controls="wp-kutu" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7.6c.3-.6.8-.6 1.1 0l.8 1.7c.2.4.1.8-.2 1.1l-.6.6c.6 1.3 1.6 2.3 2.9 2.9l.6-.6c.3-.3.7-.4 1.1-.2l1.7.8c.6.3.6.8 0 1.1-.8.5-1.8.8-2.7.6-2.6-.6-4.6-2.6-5.2-5.2-.2-.9.1-1.9.5-2.8Z" fill="currentColor"/></svg>
+    <span class="gizli">WhatsApp ile yazın</span>
+  </a>
+</div>
+</body>
+</html>
