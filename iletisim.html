@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<title>İletişim · Baran Hukuk Bürosu · Horasan / Erzurum</title>
+<meta name="description" content="Baran Hukuk Bürosu iletişim bilgileri: adres, telefon, e-posta ve iletişim formu. Horasan / Erzurum.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body class="ic">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust"><div class="k">
+  <a class="logo" href="index.html">Baran Hukuk<small>AVUKATLIK BÜROSU</small></a>
+  <nav id="ana-menu" aria-label="Ana menü">
+    <a href="index.html">Ana Sayfa</a><a href="calisma-alanlari.html">Çalışma Alanları</a><a href="ozgecmis.html">Özgeçmiş</a><a href="dilekceler.html">Dilekçeler</a><a href="hukuki-bilgiler.html">Hukuki Bilgiler</a><a href="hesaplama-araclari.html">Araçlar</a><a href="blog.html">Blog</a>
+    <a class="mobil-iletisim" href="iletisim.html" aria-current="page">İletişim</a>
+  </nav>
+  <a class="btn ust-iletisim" href="iletisim.html" aria-current="page">İletişim</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="ana-menu"><span class="menu-cizgi" aria-hidden="true"></span><span class="gizli">Menüyü aç</span></button>
+</div></header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div class="sutunlar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="k kademeli">
+    <nav class="yol" aria-label="Konum"><a href="index.html">Ana Sayfa</a><span>/</span>İletişim</nav>
+    <span class="etk">İletişim</span>
+    <h1>Büromuza <em>ulaşın</em></h1>
+    <p>Telefon, e-posta veya aşağıdaki form aracılığıyla bize ulaşabilirsiniz. Görüşmeler randevu ile büroda yapılır.</p>
+  </div>
+</div>
+
+<section class="bolum"><div class="k iletisim-izgara">
+  <div class="bilgi-liste">
+    <div><b>Adres</b>Fatih Sultan Mehmet Mh. Eren Sk. No: 29/2<br>Horasan / Erzurum</div>
+    <div><b>Telefon</b><a class="duz" href="tel:+905428032625">+90 542 803 26 25</a></div>
+    <div><b>E-posta</b><a class="duz" href="mailto:av.gunduzbrn@gmail.com">av.gunduzbrn@gmail.com</a></div>
+    <div><b>Çalışma saatleri</b>08.00 – 17.00</div>
+    <div><b>Vergi No</b>141 024 40 64</div>
+    <div><b>Yol tarifi</b><a class="duz" href="https://www.google.com/maps/search/?api=1&amp;query=Fatih+Sultan+Mehmet+Mh.+Eren+Sk.+No%3A29+Horasan+Erzurum" target="_blank" rel="noopener noreferrer">Haritada aç</a></div>
+  </div>
+
+  <form class="form" name="iletisim" method="POST" action="tesekkurler.html" data-netlify="true" netlify-honeypot="adres-alani">
+    <input type="hidden" name="form-name" value="iletisim">
+    <p class="tuzak"><label>Bu alanı boş bırakın <input name="adres-alani" tabindex="-1" autocomplete="off"></label></p>
+
+    <p class="uyari">Lütfen <strong>dava veya olay ayrıntısı ile sağlık, sabıka kaydı gibi özel nitelikli bilgiler yazmayınız</strong>; yalnızca size ulaşabilmemiz için gerekli bilgileri bırakınız. Form aracılığıyla yapılan başvurular <strong>vekâlet ilişkisi doğurmaz</strong>.</p>
+
+    <div class="form-iki">
+      <div class="form-grup"><label for="ad">Ad Soyad</label><input id="ad" name="ad" autocomplete="name" required maxlength="80"></div>
+      <div class="form-grup"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" required minlength="10" maxlength="20" pattern="[0-9+() \-]{10,20}" title="Yalnızca rakam, boşluk ve + ( ) - kullanınız"></div>
+    </div>
+    <div class="form-grup"><label for="eposta">E-posta (isteğe bağlı)</label><input id="eposta" name="eposta" type="email" autocomplete="email" maxlength="120"></div>
+    <div class="form-grup"><label for="konu">Konu başlığı</label>
+      <select id="konu" name="konu" required>
+        <option value="">Seçiniz</option>
+        <option>Ceza Hukuku</option><option>Aile ve Miras</option><option>Gayrimenkul ve Kira</option>
+        <option>İş ve Sosyal Güvenlik</option><option>İcra ve Ticaret</option><option>İdare Hukuku</option><option>Trafik Kazası ve Sigorta</option><option>Kamulaştırma ve Kadastro</option><option>Borçlar ve Tazminat</option><option>Tarım, Hayvancılık ve Kooperatif</option><option>Diğer</option>
+      </select></div>
+    <div class="form-grup"><label for="not">Kısa not (isteğe bağlı)</label>
+      <textarea id="not" name="not" maxlength="300" aria-describedby="not-ipucu"></textarea>
+      <span class="ipucu" id="not-ipucu">En fazla 300 karakter. Örnek: "Uygun olduğunuz bir saatte aranmak istiyorum."</span></div>
+    <label class="onay"><input type="checkbox" name="kvkk" required> <span><a class="duz" href="kvkk.html" target="_blank" rel="noopener noreferrer">KVKK Aydınlatma Metni</a>'ni okudum; iletişim bilgilerimin bu başvuruya cevap verilmesi amacıyla işlenmesini anladım.</span></label>
+    <button class="btn" type="submit">Gönder</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="k">
+  <div class="alt">
+    <div><b>Baran Hukuk Bürosu</b>Av. Gündüz Baran<br>Fatih Sultan Mehmet Mh. Eren Sk. No: 29/2<br>Horasan / Erzurum<br>Çalışma saatleri: 08.00 – 17.00<br><a href="tel:+905428032625">+90 542 803 26 25</a><a href="mailto:av.gunduzbrn@gmail.com">av.gunduzbrn@gmail.com</a></div>
+    <div><b>Sayfalar</b><a href="index.html">Ana Sayfa</a><a href="ozgecmis.html">Özgeçmiş</a><a href="dilekceler.html">Dilekçeler</a><a href="hukuki-bilgiler.html">Hukuki Bilgiler</a><a href="hesaplama-araclari.html">Hesaplama Araçları</a><a href="blog.html">Blog</a></div>
+    <div><b>Çalışma Alanları</b><a href="ceza-hukuku.html">Ceza</a><a href="aile-ve-miras-hukuku.html">Aile ve Miras</a><a href="gayrimenkul-ve-kira-hukuku.html">Gayrimenkul ve Kira</a><a href="is-ve-sosyal-guvenlik-hukuku.html">İş ve Sosyal Güvenlik</a><a href="icra-ve-ticaret-hukuku.html">İcra ve Ticaret</a><a href="idare-hukuku.html">İdare</a><a href="trafik-kazasi-ve-sigorta-tazminati.html">Trafik ve Sigorta</a><a href="kamulastirma-kadastro-ve-kirsal-uyusmazliklar.html">Kamulaştırma ve Kadastro</a><a href="genel-borclar-ve-tazminat.html">Borçlar ve Tazminat</a><a href="tarim-hayvancilik-ve-kooperatif.html">Tarım ve Kooperatif</a></div>
+    <div><b>İletişim</b><a href="iletisim.html">İletişim formu</a><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="gizlilik-politikasi.html">Gizlilik Politikası</a><a href="cerez-politikasi.html">Çerez Politikası</a></div>
+  </div>
+  <div class="dev-ad-alan">
+    <div class="alt-foto" aria-hidden="true"><img src="assets/img/alt-dag.jpg" alt="" width="1920" height="1282" loading="lazy"></div>
+    <p class="dev-ad" aria-hidden="true">Baran Hukuk</p>
+  </div>
+  <div class="telif"><span>© Baran Hukuk Bürosu</span><span>Sitedeki bilgiler genel niteliktedir, hukuki görüş yerine geçmez.</span></div>
+</div></footer>
+
+<div class="wp">
+  <div class="wp-kutu" id="wp-kutu" role="dialog" aria-labelledby="wp-baslik" hidden>
+    <button class="wp-kapat" type="button" aria-label="Kutuyu kapat">×</button>
+    <p class="wp-baslik" id="wp-baslik">Baran Hukuk Bürosu</p>
+    <p class="wp-mesaj">Merhaba, size nasıl yardımcı olabilirim?</p>
+    <p class="wp-not">Lütfen mesajınızda dava veya olay ayrıntısı ile sağlık, sabıka kaydı gibi özel nitelikli bilgiler paylaşmayınız. WhatsApp üzerinden yazışma vekâlet ilişkisi doğurmaz. WhatsApp'a geçtiğinizde mesajlarınız Meta'nın (WhatsApp) gizlilik koşullarına tabidir; ayrıntı için <a href="kvkk.html">KVKK Aydınlatma Metni</a>.</p>
+    <a class="wp-git" href="https://wa.me/905428032625?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'ta yaz</a>
+  </div>
+  <button class="wp-balon" type="button" hidden>Size nasıl yardımcı olabilirim?</button>
+  <a class="wp-btn" href="https://wa.me/905428032625?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-controls="wp-kutu" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7.6c.3-.6.8-.6 1.1 0l.8 1.7c.2.4.1.8-.2 1.1l-.6.6c.6 1.3 1.6 2.3 2.9 2.9l.6-.6c.3-.3.7-.4 1.1-.2l1.7.8c.6.3.6.8 0 1.1-.8.5-1.8.8-2.7.6-2.6-.6-4.6-2.6-5.2-5.2-.2-.9.1-1.9.5-2.8Z" fill="currentColor"/></svg>
+    <span class="gizli">WhatsApp ile yazın</span>
+  </a>
+</div>
+</body>
+</html>
